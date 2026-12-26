@@ -722,8 +722,8 @@
         </div>
         <div class="success" id="formSuccess" role="status">
           <div class="tick">✓</div>
-          <h3 id="successTitle" tabindex="-1">Thank you.</h3>
-          <p id="successText">Your request is with us.</p>
+          <h3 id="successTitle" tabindex="-1">Design demo.</h3>
+          <p id="successText">This is a design demo — on your live website, booking requests arrive on your WhatsApp instantly.</p>
           <button class="again" id="againBtn" type="button">Make another request →</button>
         </div>
       </div>
@@ -864,7 +864,7 @@
     });
   });
 
-  /* Booking form — front-end only, shows a success message */
+  /* Booking form — front-end demo only, shows an honest demo message (nothing is sent) */
   var form = document.getElementById('bookForm'),
       formInner = document.getElementById('formInner'),
       success = document.getElementById('formSuccess'),
@@ -899,13 +899,8 @@
       return;
     }
     formError.classList.remove('show');
-    var first = name.value.trim().split(' ')[0],
-        treat = interest.value,
-        time = document.getElementById('fTime').value;
-    sTitle.textContent = 'Thank you, ' + first + '.';
-    sText.textContent = 'Your consultation request for ' + treat + ' (' + time.toLowerCase() + ') is with us. ' +
-      'We\u2019ll call ' + phone.value.trim() + ' within one working hour, 8am\u20138pm, to confirm your appointment. ' +
-      'Your \u00A395 consultation fee is fully redeemable against any treatment plan.';
+    sTitle.textContent = 'Design demo.';
+    sText.textContent = 'This is a design demo \u2014 on your live website, booking requests arrive on your WhatsApp instantly.';
     formInner.style.display = 'none';
     success.classList.add('show');
     success.scrollIntoView({behavior:'smooth', block:'center'});
